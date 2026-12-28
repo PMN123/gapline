@@ -1,0 +1,21 @@
+{
+  "name": "gapline-campus-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline timetable repair for student-defined campus paths",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/model.test.cjs tests/solver.test.cjs tests/calendar.test.cjs && node tests/holdout.cjs",
+    "test:ui": "node tests/browser.cjs && node tests/workflows.cjs && node tests/accessibility.cjs && node tests/contrast.cjs",
+    "demo:check": "node tools/film.cjs --check",
+    "demo": "node tools/film.cjs && node tools/cover.cjs && node tools/player.cjs",
+    "demo:verify": "node tools/verify-film.cjs && node tests/player.cjs",
+    "check": "npm test && npm run test:ui && npm run demo:check && npm run demo:verify"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "axe-core": "4.11.4",
+    "playwright": "1.64.1"
+  }
+}

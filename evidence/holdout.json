@@ -1,0 +1,403 @@
+{
+  "casesSHA256": "95ac6bfff98db3ffd2f155d17a6eb5ea9f364fd526c135993bda953e7d0bb762",
+  "total": {
+    "days": 320,
+    "tuples": 17878,
+    "blockedDays": 178,
+    "calendarFlags": 58,
+    "calendarMisses": 120,
+    "disconnectedDays": 31,
+    "repairableDays": 44,
+    "jointRepairRequired": 23,
+    "greedyRepairs": 33,
+    "greedyOptimalRepairs": 32,
+    "solverRepairs": 44,
+    "impossibleDays": 134,
+    "exactDays": 320
+  },
+  "byGroup": {
+    "ordinary": {
+      "days": 80,
+      "tuples": 1507,
+      "blockedDays": 3,
+      "calendarFlags": 0,
+      "calendarMisses": 3,
+      "disconnectedDays": 0,
+      "repairableDays": 0,
+      "jointRepairRequired": 0,
+      "greedyRepairs": 0,
+      "greedyOptimalRepairs": 0,
+      "solverRepairs": 0,
+      "impossibleDays": 3,
+      "exactDays": 80
+    },
+    "tight": {
+      "days": 80,
+      "tuples": 1053,
+      "blockedDays": 73,
+      "calendarFlags": 58,
+      "calendarMisses": 15,
+      "disconnectedDays": 0,
+      "repairableDays": 9,
+      "jointRepairRequired": 5,
+      "greedyRepairs": 8,
+      "greedyOptimalRepairs": 8,
+      "solverRepairs": 9,
+      "impossibleDays": 64,
+      "exactDays": 80
+    },
+    "bridge": {
+      "days": 80,
+      "tuples": 1268,
+      "blockedDays": 45,
+      "calendarFlags": 0,
+      "calendarMisses": 45,
+      "disconnectedDays": 31,
+      "repairableDays": 5,
+      "jointRepairRequired": 0,
+      "greedyRepairs": 5,
+      "greedyOptimalRepairs": 5,
+      "solverRepairs": 5,
+      "impossibleDays": 40,
+      "exactDays": 80
+    },
+    "reshuffle": {
+      "days": 80,
+      "tuples": 14050,
+      "blockedDays": 57,
+      "calendarFlags": 0,
+      "calendarMisses": 57,
+      "disconnectedDays": 0,
+      "repairableDays": 30,
+      "jointRepairRequired": 18,
+      "greedyRepairs": 20,
+      "greedyOptimalRepairs": 19,
+      "solverRepairs": 30,
+      "impossibleDays": 27,
+      "exactDays": 80
+    }
+  },
+  "firstGreedyMiss": {
+    "group": "tight",
+    "seed": 90178069,
+    "day": {
+      "nodes": [
+        {
+          "id": "n0"
+        },
+        {
+          "id": "n1"
+        },
+        {
+          "id": "n2"
+        },
+        {
+          "id": "n3"
+        },
+        {
+          "id": "n4"
+        },
+        {
+          "id": "n5"
+        },
+        {
+          "id": "n6"
+        },
+        {
+          "id": "n7"
+        },
+        {
+          "id": "n8"
+        },
+        {
+          "id": "n9"
+        }
+      ],
+      "edges": [
+        {
+          "id": "e0",
+          "a": "n0",
+          "b": "n1",
+          "kind": "path",
+          "meters": 142,
+          "wait": 0
+        },
+        {
+          "id": "e1",
+          "a": "n0",
+          "b": "n8",
+          "kind": "stairs",
+          "meters": 145,
+          "wait": 0
+        },
+        {
+          "id": "e2",
+          "a": "n1",
+          "b": "n2",
+          "kind": "path",
+          "meters": 49,
+          "wait": 0
+        },
+        {
+          "id": "e3",
+          "a": "n1",
+          "b": "n6",
+          "kind": "path",
+          "meters": 164,
+          "wait": 0
+        },
+        {
+          "id": "e4",
+          "a": "n1",
+          "b": "n8",
+          "kind": "stairs",
+          "meters": 47,
+          "wait": 0
+        },
+        {
+          "id": "e5",
+          "a": "n2",
+          "b": "n3",
+          "kind": "ramp",
+          "meters": 47,
+          "wait": 0
+        },
+        {
+          "id": "e6",
+          "a": "n2",
+          "b": "n4",
+          "kind": "stairs",
+          "meters": 142,
+          "wait": 0
+        },
+        {
+          "id": "e7",
+          "a": "n2",
+          "b": "n6",
+          "kind": "ramp",
+          "meters": 66,
+          "wait": 0
+        },
+        {
+          "id": "e8",
+          "a": "n3",
+          "b": "n4",
+          "kind": "path",
+          "meters": 42,
+          "wait": 0
+        },
+        {
+          "id": "e9",
+          "a": "n3",
+          "b": "n5",
+          "kind": "stairs",
+          "meters": 169,
+          "wait": 0
+        },
+        {
+          "id": "e10",
+          "a": "n3",
+          "b": "n7",
+          "kind": "path",
+          "meters": 34,
+          "wait": 0
+        },
+        {
+          "id": "e11",
+          "a": "n4",
+          "b": "n5",
+          "kind": "ramp",
+          "meters": 123,
+          "wait": 0
+        },
+        {
+          "id": "e12",
+          "a": "n4",
+          "b": "n8",
+          "kind": "ramp",
+          "meters": 127,
+          "wait": 0
+        },
+        {
+          "id": "e13",
+          "a": "n5",
+          "b": "n6",
+          "kind": "path",
+          "meters": 157,
+          "wait": 0
+        },
+        {
+          "id": "e14",
+          "a": "n5",
+          "b": "n7",
+          "kind": "stairs",
+          "meters": 91,
+          "wait": 0
+        },
+        {
+          "id": "e15",
+          "a": "n6",
+          "b": "n7",
+          "kind": "path",
+          "meters": 164,
+          "wait": 0
+        },
+        {
+          "id": "e16",
+          "a": "n6",
+          "b": "n8",
+          "kind": "ramp",
+          "meters": 48,
+          "wait": 0
+        },
+        {
+          "id": "e17",
+          "a": "n7",
+          "b": "n8",
+          "kind": "path",
+          "meters": 118,
+          "wait": 0
+        },
+        {
+          "id": "e18",
+          "a": "n7",
+          "b": "n9",
+          "kind": "stairs",
+          "meters": 124,
+          "wait": 0
+        },
+        {
+          "id": "e19",
+          "a": "n8",
+          "b": "n9",
+          "kind": "ramp",
+          "meters": 93,
+          "wait": 0
+        },
+        {
+          "id": "e20",
+          "a": "n9",
+          "b": "n0",
+          "kind": "ramp",
+          "meters": 170,
+          "wait": 0
+        }
+      ],
+      "policy": {
+        "stepFree": false,
+        "speed": 74,
+        "buffer": 0,
+        "closed": [
+          "e3",
+          "e6",
+          "e16"
+        ]
+      },
+      "events": [
+        {
+          "id": "c1",
+          "title": "Activity 1",
+          "locked": false,
+          "options": [
+            {
+              "id": "s1-0",
+              "node": "n9",
+              "start": 520,
+              "end": 569
+            },
+            {
+              "id": "s1-1",
+              "node": "n0",
+              "start": 545,
+              "end": 594
+            },
+            {
+              "id": "s1-2",
+              "node": "n1",
+              "start": 515,
+              "end": 564
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "title": "Activity 3",
+          "locked": false,
+          "options": [
+            {
+              "id": "s3-0",
+              "node": "n7",
+              "start": 614,
+              "end": 660
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "title": "Activity 2",
+          "locked": false,
+          "options": [
+            {
+              "id": "s2-0",
+              "node": "n5",
+              "start": 569,
+              "end": 606
+            },
+            {
+              "id": "s2-1",
+              "node": "n2",
+              "start": 554,
+              "end": 591
+            },
+            {
+              "id": "s2-2",
+              "node": "n3",
+              "start": 554,
+              "end": 591
+            }
+          ]
+        },
+        {
+          "id": "c0",
+          "title": "Activity 0",
+          "locked": false,
+          "options": [
+            {
+              "id": "s0-0",
+              "node": "n6",
+              "start": 480,
+              "end": 516
+            },
+            {
+              "id": "s0-1",
+              "node": "n7",
+              "start": 470,
+              "end": 506
+            },
+            {
+              "id": "s0-2",
+              "node": "n4",
+              "start": 470,
+              "end": 506
+            }
+          ]
+        }
+      ]
+    },
+    "initialFailures": 1,
+    "greedyChoices": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "remainingFailures": 1,
+    "optimalChoices": [
+      2,
+      0,
+      0,
+      1
+    ],
+    "minimumSlackSeconds": 119
+  }
+}

@@ -1,0 +1,65 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 810
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Topic,Arial,21,&H00A6F7DC,&H00A6F7DC,&H00000000,&H00000000,-1,0,0,0,100,100,1,0,1,0,0,4,44,0,0,1
+Style: Copy,Arial,28,&H00FAFFFD,&H00FAFFFD,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,4,304,10,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:06.00,Topic,,0,0,0,,{\pos(44,765)}GAPLINE
+Dialogue: 0,0:00:00.00,0:00:06.00,Copy,,0,0,0,,{\pos(304,765)}College/University division\NCan you get from algebra to lab in ten minutes?
+Dialogue: 0,0:00:06.00,0:00:12.00,Topic,,0,0,0,,{\pos(44,765)}01   /   THE GAP
+Dialogue: 0,0:00:06.00,0:00:12.00,Copy,,0,0,0,,{\pos(304,765)}Algebra ends at 09:50. Lab starts at 10:00.\NOn this fictional campus, ten minutes won’t work.
+Dialogue: 0,0:00:12.00,0:00:19.00,Topic,,0,0,0,,{\pos(44,765)}01   /   THE GAP
+Dialogue: 0,0:00:12.00,0:00:19.00,Copy,,0,0,0,,{\pos(304,765)}The fastest step-free route includes a 90-second lift wait.\NTravel alone takes 10 minutes and 30 seconds.
+Dialogue: 0,0:00:19.00,0:00:25.00,Topic,,0,0,0,,{\pos(44,765)}01   /   THE GAP
+Dialogue: 0,0:00:19.00,0:00:25.00,Copy,,0,0,0,,{\pos(304,765)}With two minutes to settle in, the student needs 12½ minutes.\NThe gap is 2½ minutes too short.
+Dialogue: 0,0:00:25.00,0:00:31.00,Topic,,0,0,0,,{\pos(44,765)}01   /   THE GAP
+Dialogue: 0,0:00:25.00,0:00:31.00,Copy,,0,0,0,,{\pos(304,765)}Closing the lift adds 4 minutes and 25 seconds.\NClosing the lab entrance blocks two trips.
+Dialogue: 0,0:00:31.00,0:00:37.00,Topic,,0,0,0,,{\pos(44,765)}02   /   OPTIONS
+Dialogue: 0,0:00:31.00,0:00:37.00,Copy,,0,0,0,,{\pos(304,765)}Lock fixed commitments. Add options for the rest.\NThe lab offers two other sections.
+Dialogue: 0,0:00:37.00,0:00:44.00,Topic,,0,0,0,,{\pos(44,765)}02   /   OPTIONS
+Dialogue: 0,0:00:37.00,0:00:44.00,Copy,,0,0,0,,{\pos(304,765)}JavaScript removes closed paths and any excluded stairs.\NDijkstra’s algorithm finds the fastest remaining route.
+Dialogue: 0,0:00:44.00,0:00:50.00,Topic,,0,0,0,,{\pos(44,765)}02   /   OPTIONS
+Dialogue: 0,0:00:44.00,0:00:50.00,Copy,,0,0,0,,{\pos(304,765)}Two of six schedules work. Gapline checks the whole day\Nand ranks the fewest swaps first.
+Dialogue: 0,0:00:50.00,0:00:56.00,Topic,,0,0,0,,{\pos(44,765)}02   /   OPTIONS
+Dialogue: 0,0:00:50.00,0:00:56.00,Copy,,0,0,0,,{\pos(304,765)}Moving lab later fixes the first crossing.\NBut the next one has only three minutes to spare.
+Dialogue: 0,0:00:56.00,0:01:02.00,Topic,,0,0,0,,{\pos(44,765)}02   /   OPTIONS
+Dialogue: 0,0:00:56.00,0:01:02.00,Copy,,0,0,0,,{\pos(304,765)}Both fixes move one class. Which leaves more time?\NAt Commons, the smallest margin is 4m 5s.
+Dialogue: 0,0:01:02.00,0:01:08.00,Topic,,0,0,0,,{\pos(44,765)}03   /   APPLY
+Dialogue: 0,0:01:02.00,0:01:08.00,Copy,,0,0,0,,{\pos(304,765)}Check the next route. Every crossing fits.\NApplying the fix only changes this plan.
+Dialogue: 0,0:01:08.00,0:01:15.00,Topic,,0,0,0,,{\pos(44,765)}03   /   APPLY
+Dialogue: 0,0:01:08.00,0:01:15.00,Copy,,0,0,0,,{\pos(304,765)}Export a calendar file with time reserved for each trip and buffer.\NThe remaining minutes stay free.
+Dialogue: 0,0:01:15.00,0:01:22.00,Topic,,0,0,0,,{\pos(44,765)}04   /   LAB DAY
+Dialogue: 0,0:01:15.00,0:01:22.00,Copy,,0,0,0,,{\pos(304,765)}On Lab day, moving Circuits later would make the student late for Robotics.\NA single swap only moves the problem.
+Dialogue: 0,0:01:22.00,0:01:28.00,Topic,,0,0,0,,{\pos(44,765)}04   /   LAB DAY
+Dialogue: 0,0:01:22.00,0:01:28.00,Copy,,0,0,0,,{\pos(304,765)}Move both sections ten minutes later.\NOnly one of four timetables works.
+Dialogue: 0,0:01:28.00,0:01:33.00,Topic,,0,0,0,,{\pos(44,765)}04   /   LAB DAY
+Dialogue: 0,0:01:28.00,0:01:33.00,Copy,,0,0,0,,{\pos(304,765)}Now check Circuits to Robotics.\NThere are three minutes to spare.
+Dialogue: 0,0:01:33.00,0:01:39.00,Topic,,0,0,0,,{\pos(44,765)}05   /   OUTAGE
+Dialogue: 0,0:01:33.00,0:01:39.00,Copy,,0,0,0,,{\pos(304,765)}The lift is out. The open detour takes longer.\NWith the lab locked, no schedule works.
+Dialogue: 0,0:01:39.00,0:01:45.00,Topic,,0,0,0,,{\pos(44,765)}05   /   OUTAGE
+Dialogue: 0,0:01:39.00,0:01:45.00,Copy,,0,0,0,,{\pos(304,765)}Gapline shows what stops the day from working.\NThe student decides whether to unlock the lab.
+Dialogue: 0,0:01:45.00,0:01:51.00,Topic,,0,0,0,,{\pos(44,765)}05   /   OUTAGE
+Dialogue: 0,0:01:45.00,0:01:51.00,Copy,,0,0,0,,{\pos(304,765)}Unlock Physics lab and switch sections. The lift stays closed.\NThe route still avoids stairs.
+Dialogue: 0,0:01:51.00,0:01:59.00,Topic,,0,0,0,,{\pos(44,765)}06   /   MY CAMPUS
+Dialogue: 0,0:01:51.00,0:01:59.00,Copy,,0,0,0,,{\pos(304,765)}For another campus, enter your own places and two-way travel times.\NHere’s a fictional 12-minute estimate from Library to Studio.
+Dialogue: 0,0:01:59.00,0:02:06.00,Topic,,0,0,0,,{\pos(44,765)}06   /   MY CAMPUS
+Dialogue: 0,0:01:59.00,0:02:06.00,Copy,,0,0,0,,{\pos(304,765)}Start a personal map. Add a study block ending at 09:50.\NUnknown paths stay unavailable until you add them.
+Dialogue: 0,0:02:06.00,0:02:13.00,Topic,,0,0,0,,{\pos(44,765)}06   /   MY CAMPUS
+Dialogue: 0,0:02:06.00,0:02:13.00,Copy,,0,0,0,,{\pos(304,765)}A 10:00 class at Studio leaves ten minutes.\NWith the buffer, it takes fourteen. Four minutes short.
+Dialogue: 0,0:02:13.00,0:02:20.00,Topic,,0,0,0,,{\pos(44,765)}06   /   MY CAMPUS
+Dialogue: 0,0:02:13.00,0:02:20.00,Copy,,0,0,0,,{\pos(304,765)}Enter a real alternative when one exists. In this example,\Na second section starts five minutes later.
+Dialogue: 0,0:02:20.00,0:02:27.00,Topic,,0,0,0,,{\pos(44,765)}06   /   MY CAMPUS
+Dialogue: 0,0:02:20.00,0:02:27.00,Copy,,0,0,0,,{\pos(304,765)}One minute to spare. Save a file to edit later.\NGapline runs offline without accounts or tracking.
+Dialogue: 0,0:02:27.00,0:02:35.00,Topic,,0,0,0,,{\pos(44,765)}07   /   RESULTS
+Dialogue: 0,0:02:27.00,0:02:35.00,Copy,,0,0,0,,{\pos(304,765)}In 320 synthetic days, 44 blocked schedules had a fix.\NJoint search found all 44. A greedy one-change method found 33.
+Dialogue: 0,0:02:35.00,0:02:42.00,Topic,,0,0,0,,{\pos(44,765)}07   /   RESULTS
+Dialogue: 0,0:02:35.00,0:02:42.00,Copy,,0,0,0,,{\pos(304,765)}These results come from synthetic tests.\NCheck actual paths and available sections before enrolling.
+Dialogue: 0,0:02:42.00,0:02:50.00,Topic,,0,0,0,,{\pos(44,765)}CREDITS
+Dialogue: 0,0:02:42.00,0:02:50.00,Copy,,0,0,0,,{\pos(304,765)}Gapline   ·   JavaScript, HTML, CSS, SVG   ·   Playwright, FFmpeg\NOpenAI Codex generated code, examples, tests, text and this demo.

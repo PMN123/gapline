@@ -1,0 +1,235 @@
+{
+  "method": "Offline automated DOM scans, no human study",
+  "engine": "axe-core 4.11.4",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa",
+    "best-practice"
+  ],
+  "views": [
+    {
+      "label": "Tuesday",
+      "width": 1280,
+      "passes": 39,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "text"
+      ],
+      "violations": []
+    },
+    {
+      "label": "route",
+      "width": 1280,
+      "passes": 22,
+      "needsManualReview": [],
+      "incompleteElements": [],
+      "violations": []
+    },
+    {
+      "label": "outages",
+      "width": 1280,
+      "passes": 21,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "P"
+      ],
+      "violations": []
+    },
+    {
+      "label": "fix",
+      "width": 1280,
+      "passes": 21,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "P"
+      ],
+      "violations": []
+    },
+    {
+      "label": "edit",
+      "width": 1280,
+      "passes": 27,
+      "needsManualReview": [],
+      "incompleteElements": [],
+      "violations": []
+    },
+    {
+      "label": "settings",
+      "width": 1280,
+      "passes": 22,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "P"
+      ],
+      "violations": []
+    },
+    {
+      "label": "files",
+      "width": 1280,
+      "passes": 19,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "SMALL",
+        "P"
+      ],
+      "violations": []
+    },
+    {
+      "label": "help",
+      "width": 1280,
+      "passes": 19,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "P"
+      ],
+      "violations": []
+    },
+    {
+      "label": "examples",
+      "width": 1280,
+      "passes": 19,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "P"
+      ],
+      "violations": []
+    },
+    {
+      "label": "expand",
+      "width": 1280,
+      "passes": 26,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "text"
+      ],
+      "violations": []
+    },
+    {
+      "label": "places",
+      "width": 1280,
+      "passes": 27,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "P"
+      ],
+      "violations": []
+    },
+    {
+      "label": "Repaired day",
+      "width": 1280,
+      "passes": 39,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "text"
+      ],
+      "violations": []
+    },
+    {
+      "label": "Calendar",
+      "width": 1280,
+      "passes": 22,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "P"
+      ],
+      "violations": []
+    },
+    {
+      "label": "Phone schedule",
+      "width": 360,
+      "passes": 39,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "text",
+        "SPAN"
+      ],
+      "violations": []
+    },
+    {
+      "label": "Phone campus editor",
+      "width": 360,
+      "passes": 28,
+      "needsManualReview": [],
+      "incompleteElements": [],
+      "violations": []
+    },
+    {
+      "label": "Phone personal map",
+      "width": 360,
+      "passes": 38,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "text"
+      ],
+      "violations": []
+    },
+    {
+      "label": "Personal conflict",
+      "width": 360,
+      "passes": 39,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "text"
+      ],
+      "violations": []
+    },
+    {
+      "label": "Explanation",
+      "width": 360,
+      "passes": 19,
+      "needsManualReview": [
+        "color-contrast"
+      ],
+      "incompleteElements": [
+        "P",
+        "SMALL"
+      ],
+      "violations": []
+    },
+    {
+      "label": "Captioned video and interactive transcript",
+      "width": 1280,
+      "passes": 34,
+      "needsManualReview": [
+        "video-caption"
+      ],
+      "incompleteElements": [
+        "VIDEO"
+      ],
+      "violations": []
+    }
+  ],
+  "browser": "Chromium 156.0.8078.4",
+  "issues": 0
+}

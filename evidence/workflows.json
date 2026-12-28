@@ -1,0 +1,55 @@
+{
+  "method": "Scripted Chromium walkthroughs using visible controls. No human participants. Each click, key press, field fill, selection or file choice counts once. Page setup, fixture construction, reloads and assertions are not counted. Counts describe these scripts, not minimum effort.",
+  "browser": "156.0.8078.4",
+  "completed": [
+    {
+      "task": "Preview and apply the best Tuesday repair",
+      "actions": 2
+    },
+    {
+      "task": "Undo the repair",
+      "actions": 1
+    },
+    {
+      "task": "Preview a single lift closure, apply it and restore the day",
+      "actions": 3
+    },
+    {
+      "task": "Open Lab day and apply both section swaps",
+      "actions": 4
+    },
+    {
+      "task": "Diagnose the locked lab and recover with the lift still closed",
+      "actions": 7
+    },
+    {
+      "task": "Enter two places, two path types and two classes, with stairs excluded",
+      "actions": 19
+    },
+    {
+      "task": "Allow a stair shortcut, preview its closure and switch to the slower path",
+      "actions": 5
+    },
+    {
+      "task": "Changing endpoints clears the old duration, closure and stair flag",
+      "actions": 6
+    },
+    {
+      "task": "Add a genuine alternate time, repair, save, reload and inspect personal calendar blocks",
+      "actions": 15
+    },
+    {
+      "task": "Removal focus, duplicate name rejection and cancellation preserve the applied day",
+      "actions": 11
+    },
+    {
+      "task": "Narrow phone with eight classes, twelve connected places, long labels and keyboard return",
+      "actions": 18
+    },
+    {
+      "task": "Keyboard skip link, dialog focus return, reduced motion and forced colors",
+      "actions": 6
+    }
+  ],
+  "issues": []
+}

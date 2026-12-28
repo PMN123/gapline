@@ -1,0 +1,17 @@
+# Local checkouts and generated QA files
+node_modules/
+.work/
+*.log
+.DS_Store
+# Personal downloads should never enter source control
+*.ics
+gapline*.json
+# Drafts or interrupted capture
+*.part
+# Local handoff material
+MORNING.md
+docs/OWNERSHIP.md
+docs/PITCH.md
+docs/SUBMISSION.md
+evidence/LOCAL-CHECK.md
+release/

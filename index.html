@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Gapline · Campus schedule planner</title>
+    <link rel="icon" href="mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="src/solver.js"></script>
+    <script defer src="src/model.js"></script>
+    <script defer src="src/map.js"></script>
+    <script defer src="src/calendar.js"></script>
+    <script defer src="src/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#schedule">Skip to schedule</a>
+    <header>
+      <nav class="wrap" aria-label="Plan tools">
+        <div class="brand"><img src="mark.svg" alt="" width="36" height="36" />Gapline</div>
+        <span class="subtitle">Campus planner</span>
+        <span class="spacer"></span>
+        <button data-act="examples"><i data-icon="book"></i>Examples</button>
+        <button data-act="places" id="places"><i data-icon="pin"></i>My campus</button>
+        <button data-act="files"><i data-icon="folder"></i>File<i data-icon="down"></i></button>
+        <button class="square" aria-label="How it works" data-act="help" title="How it works">
+          <i data-icon="help"></i>
+        </button>
+      </nav>
+    </header>
+    <main class="wrap" id="schedule" tabindex="-1">
+      <div id="toolbar"></div>
+      <div class="workspace">
+        <section class="card" aria-label="Day timeline" id="timeline"></section>
+        <section class="card" aria-label="Transfer details" id="detail" tabindex="-1"></section>
+      </div>
+      <footer>
+        <span><i data-icon="shield"></i> Local only. Save a plan file to keep changes.</span>
+        <button class="text" data-act="help">How Gapline works<i data-icon="up-right"></i></button>
+      </footer>
+      <div id="toast" aria-hidden="true" hidden></div>
+    </main>
+    <dialog id="sheet" aria-labelledby="heading"><div id="sheet-body"></div></dialog>
+    <input type="file" accept=".json,application/json" hidden id="upload" />
+    <div id="announce" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <noscript>Enable JavaScript to run Gapline. The planner works offline.</noscript>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "seed": 638720263,
+  "groups": [
+    "ordinary",
+    "tight",
+    "bridge",
+    "reshuffle"
+  ],
+  "perGroup": 80,
+  "protocolSHA256": "2cef4b3d2b7cd495da3ca24a0494dbabc2cf9afebb5548dedbe9dca1ee2b1044",
+  "casesSHA256": "95ac6bfff98db3ffd2f155d17a6eb5ea9f364fd526c135993bda953e7d0bb762",
+  "frozenUTC": "2026-12-26T20:42:06.241Z"
+}

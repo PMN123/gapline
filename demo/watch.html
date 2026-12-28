@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self'; base-uri 'none'; object-src 'none'; connect-src 'none'">
+<title>Gapline · Watch the campus planner</title>
+<link rel="icon" href="../mark.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193c31;background:#f7f7f0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+header,main{width:min(1450px,94%);margin:0 auto}header,section nav,.wordmark{display:flex;align-items:center;gap:15px}
+header{justify-content:space-between;padding:22px 0;border-bottom:1px solid #d6dbd1}
+.wordmark{gap:10px;font-size:24px;letter-spacing:-.8px}h1{font-size:clamp(28px,3vw,44px);margin:24px 0 6px;line-height:1.1;letter-spacing:-.045em}
+.grid{display:grid;grid-template-columns: minmax(0,2.65fr) minmax(310px,1fr);gap:20px;align-items:start;margin:25px 0}
+a{color:#185640;font-weight:600;text-underline-offset:4px}
+header a{padding:9px 15px;background:#184b3d;color:white;text-decoration:none;border-radius:10px}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #205ea4;outline-offset:2px}
+video{width:100%;display:block;border-radius:16px;background:#162f28;aspect-ratio:16 / 9}
+section nav{flex-wrap:wrap;padding:17px 4px;gap:12px 20px;font-size:14px}
+h2{margin:0;font-size:21px;letter-spacing:-.4px}p{margin:5px 0;color:#506459}
+article{border:1px solid #d0dccc;border-radius:16px;background:#fff;overflow:hidden}
+.intro{padding:16px 20px 10px}article p{font-size:14px}
+ol{padding:5px 10px;margin:0;list-style:none;overflow:auto;max-height:clamp(380px,38vw,560px);scroll-padding-block:10px}
+li+li{border-top:1px solid #edf0eb}
+button{font:inherit;display:flex;text-align:left;gap:13px;padding:13px 12px;background:white;color:inherit;border:none;border-radius:8px;width:100%;cursor:pointer;font-size:15px}
+time{color:#24513e;font-weight:700;font-variant-numeric:tabular-nums}
+button[aria-current]{background:#e5f3d9}button:hover{background:#edf2e8}
+@media(max-width:940px){.grid{display:block}section nav{margin-bottom:8px}header{padding:16px 0}.wordmark{font-size:21px}ol{max-height:54vh}header a{font-size:14px}}
+@media(max-width:500px){button{gap:8px;padding:12px 6px}section nav{font-size:13px}h1{margin:18px 0 10px}.grid{margin-top:16px}.wordmark img{width:30px}}
+</style>
+</head>
+<body>
+<header><strong class="wordmark"><img src="../mark.svg" width="35" height="35" alt="">Gapline</strong><a href="../index.html">Open planner →</a></header>
+<main>
+<h1>Can you make the next class?</h1>
+<p>College/University division · Silent walkthrough with on-screen captions · 2 min 50 sec</p>
+<div class="grid">
+<section aria-label="Demonstration">
+<video controls playsinline preload="metadata" poster="poster.png" src="Gapline.mp4" aria-label="Gapline demonstration with open captions" aria-describedby="description">Open Gapline.mp4 in your video player.</video>
+<nav aria-label="Video files"><a href="Gapline.mp4">Open MP4</a><a download href="Gapline.vtt">WebVTT captions</a><a download href="Gapline.srt">SRT captions</a><a href="TRANSCRIPT.md">Text transcript</a></nav>
+<p id="description">A scripted recording of the working app. A student compares alternate sections, tests a lift outage, builds a personal route and saves a schedule. All examples are fictional.</p>
+</section>
+<article aria-labelledby="transcript">
+<div class="intro"><h2 id="transcript">Transcript</h2><p>Choose a line to jump to that moment.</p></div>
+<ol><li><button data-at="0"><time datetime="PT0S">00:00</time><span>College/University division Can you get from algebra to lab in ten minutes?</span></button></li>
+<li><button data-at="6"><time datetime="PT6S">00:06</time><span>Algebra ends at 09:50. Lab starts at 10:00. On this fictional campus, ten minutes won’t work.</span></button></li>
+<li><button data-at="12"><time datetime="PT12S">00:12</time><span>The fastest step-free route includes a 90-second lift wait. Travel alone takes 10 minutes and 30 seconds.</span></button></li>
+<li><button data-at="19"><time datetime="PT19S">00:19</time><span>With two minutes to settle in, the student needs 12½ minutes. The gap is 2½ minutes too short.</span></button></li>
+<li><button data-at="25"><time datetime="PT25S">00:25</time><span>Closing the lift adds 4 minutes and 25 seconds. Closing the lab entrance blocks two trips.</span></button></li>
+<li><button data-at="31"><time datetime="PT31S">00:31</time><span>Lock fixed commitments. Add options for the rest. The lab offers two other sections.</span></button></li>
+<li><button data-at="37"><time datetime="PT37S">00:37</time><span>JavaScript removes closed paths and any excluded stairs. Dijkstra’s algorithm finds the fastest remaining route.</span></button></li>
+<li><button data-at="44"><time datetime="PT44S">00:44</time><span>Two of six schedules work. Gapline checks the whole day and ranks the fewest swaps first.</span></button></li>
+<li><button data-at="50"><time datetime="PT50S">00:50</time><span>Moving lab later fixes the first crossing. But the next one has only three minutes to spare.</span></button></li>
+<li><button data-at="56"><time datetime="PT56S">00:56</time><span>Both fixes move one class. Which leaves more time? At Commons, the smallest margin is 4m 5s.</span></button></li>
+<li><button data-at="62"><time datetime="PT62S">01:02</time><span>Check the next route. Every crossing fits. Applying the fix only changes this plan.</span></button></li>
+<li><button data-at="68"><time datetime="PT68S">01:08</time><span>Export a calendar file with time reserved for each trip and buffer. The remaining minutes stay free.</span></button></li>
+<li><button data-at="75"><time datetime="PT75S">01:15</time><span>On Lab day, moving Circuits later would make the student late for Robotics. A single swap only moves the problem.</span></button></li>
+<li><button data-at="82"><time datetime="PT82S">01:22</time><span>Move both sections ten minutes later. Only one of four timetables works.</span></button></li>
+<li><button data-at="88"><time datetime="PT88S">01:28</time><span>Now check Circuits to Robotics. There are three minutes to spare.</span></button></li>
+<li><button data-at="93"><time datetime="PT93S">01:33</time><span>The lift is out. The open detour takes longer. With the lab locked, no schedule works.</span></button></li>
+<li><button data-at="99"><time datetime="PT99S">01:39</time><span>Gapline shows what stops the day from working. The student decides whether to unlock the lab.</span></button></li>
+<li><button data-at="105"><time datetime="PT105S">01:45</time><span>Unlock Physics lab and switch sections. The lift stays closed. The route still avoids stairs.</span></button></li>
+<li><button data-at="111"><time datetime="PT111S">01:51</time><span>For another campus, enter your own places and two-way travel times. Here’s a fictional 12-minute estimate from Library to Studio.</span></button></li>
+<li><button data-at="119"><time datetime="PT119S">01:59</time><span>Start a personal map. Add a study block ending at 09:50. Unknown paths stay unavailable until you add them.</span></button></li>
+<li><button data-at="126"><time datetime="PT126S">02:06</time><span>A 10:00 class at Studio leaves ten minutes. With the buffer, it takes fourteen. Four minutes short.</span></button></li>
+<li><button data-at="133"><time datetime="PT133S">02:13</time><span>Enter a real alternative when one exists. In this example, a second section starts five minutes later.</span></button></li>
+<li><button data-at="140"><time datetime="PT140S">02:20</time><span>One minute to spare. Save a file to edit later. Gapline runs offline without accounts or tracking.</span></button></li>
+<li><button data-at="147"><time datetime="PT147S">02:27</time><span>In 320 synthetic days, 44 blocked schedules had a fix. Joint search found all 44. A greedy one-change method found 33.</span></button></li>
+<li><button data-at="155"><time datetime="PT155S">02:35</time><span>These results come from synthetic tests. Check actual paths and available sections before enrolling.</span></button></li>
+<li><button data-at="162"><time datetime="PT162S">02:42</time><span>Gapline   ·   JavaScript, HTML, CSS, SVG   ·   Playwright, FFmpeg OpenAI Codex generated code, examples, tests, text and this demo.</span></button></li></ol>
+</article>
+</div>
+</main>
+<script>
+const video=document.querySelector('video'),list=document.querySelector('ol'),all=[...list.querySelectorAll('button')];
+let previous=null;
+function mark(){
+ const next=all.filter(button=>Number(button.dataset.at)<=video.currentTime).pop();
+ if(!next||next===previous)return;
+ if(previous)previous.removeAttribute('aria-current');
+ next.setAttribute('aria-current','time');
+ previous=next;
+ if(!video.paused&&!list.matches(':hover,:focus-within')){
+  const r=next.getBoundingClientRect(),box=list.getBoundingClientRect();
+  if(r.bottom>box.bottom||r.top<box.top)list.scrollTop+=r.top-box.top-10;
+ }
+}
+for(const button of all)button.addEventListener('click',()=>{
+ video.currentTime=Number(button.dataset.at);
+ mark();
+ video.play().catch(()=>video.focus());
+});
+video.addEventListener('timeupdate',mark);
+mark();
+</script>
+</body>
+</html>

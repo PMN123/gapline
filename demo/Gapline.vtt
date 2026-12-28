@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+College/University division
+Can you get from algebra to lab in ten minutes?
+
+00:00:06.000 --> 00:00:12.000
+Algebra ends at 09:50. Lab starts at 10:00.
+On this fictional campus, ten minutes won’t work.
+
+00:00:12.000 --> 00:00:19.000
+The fastest step-free route includes a 90-second lift wait.
+Travel alone takes 10 minutes and 30 seconds.
+
+00:00:19.000 --> 00:00:25.000
+With two minutes to settle in, the student needs 12½ minutes.
+The gap is 2½ minutes too short.
+
+00:00:25.000 --> 00:00:31.000
+Closing the lift adds 4 minutes and 25 seconds.
+Closing the lab entrance blocks two trips.
+
+00:00:31.000 --> 00:00:37.000
+Lock fixed commitments. Add options for the rest.
+The lab offers two other sections.
+
+00:00:37.000 --> 00:00:44.000
+JavaScript removes closed paths and any excluded stairs.
+Dijkstra’s algorithm finds the fastest remaining route.
+
+00:00:44.000 --> 00:00:50.000
+Two of six schedules work. Gapline checks the whole day
+and ranks the fewest swaps first.
+
+00:00:50.000 --> 00:00:56.000
+Moving lab later fixes the first crossing.
+But the next one has only three minutes to spare.
+
+00:00:56.000 --> 00:01:02.000
+Both fixes move one class. Which leaves more time?
+At Commons, the smallest margin is 4m 5s.
+
+00:01:02.000 --> 00:01:08.000
+Check the next route. Every crossing fits.
+Applying the fix only changes this plan.
+
+00:01:08.000 --> 00:01:15.000
+Export a calendar file with time reserved for each trip and buffer.
+The remaining minutes stay free.
+
+00:01:15.000 --> 00:01:22.000
+On Lab day, moving Circuits later would make the student late for Robotics.
+A single swap only moves the problem.
+
+00:01:22.000 --> 00:01:28.000
+Move both sections ten minutes later.
+Only one of four timetables works.
+
+00:01:28.000 --> 00:01:33.000
+Now check Circuits to Robotics.
+There are three minutes to spare.
+
+00:01:33.000 --> 00:01:39.000
+The lift is out. The open detour takes longer.
+With the lab locked, no schedule works.
+
+00:01:39.000 --> 00:01:45.000
+Gapline shows what stops the day from working.
+The student decides whether to unlock the lab.
+
+00:01:45.000 --> 00:01:51.000
+Unlock Physics lab and switch sections. The lift stays closed.
+The route still avoids stairs.
+
+00:01:51.000 --> 00:01:59.000
+For another campus, enter your own places and two-way travel times.
+Here’s a fictional 12-minute estimate from Library to Studio.
+
+00:01:59.000 --> 00:02:06.000
+Start a personal map. Add a study block ending at 09:50.
+Unknown paths stay unavailable until you add them.
+
+00:02:06.000 --> 00:02:13.000
+A 10:00 class at Studio leaves ten minutes.
+With the buffer, it takes fourteen. Four minutes short.
+
+00:02:13.000 --> 00:02:20.000
+Enter a real alternative when one exists. In this example,
+a second section starts five minutes later.
+
+00:02:20.000 --> 00:02:27.000
+One minute to spare. Save a file to edit later.
+Gapline runs offline without accounts or tracking.
+
+00:02:27.000 --> 00:02:35.000
+In 320 synthetic days, 44 blocked schedules had a fix.
+Joint search found all 44. A greedy one-change method found 33.
+
+00:02:35.000 --> 00:02:42.000
+These results come from synthetic tests.
+Check actual paths and available sections before enrolling.
+
+00:02:42.000 --> 00:02:50.000
+Gapline   ·   JavaScript, HTML, CSS, SVG   ·   Playwright, FFmpeg
+OpenAI Codex generated code, examples, tests, text and this demo.
+

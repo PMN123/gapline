@@ -1,0 +1,110 @@
+[
+  {
+    "item": "Dialog text",
+    "ink": "#5d6c67",
+    "backing": "#ffffff",
+    "ratio": 5.52
+  },
+  {
+    "item": "Dialog hint on hover",
+    "ink": "#5d6c67",
+    "backing": "#e8ede4",
+    "ratio": 4.64
+  },
+  {
+    "item": "Fictional campus badge",
+    "ink": "#536459",
+    "backing": "#fffefa",
+    "ratio": 6.24
+  },
+  {
+    "item": "Alder labels on halo",
+    "ink": "#476052",
+    "backing": "#f7f8e9",
+    "ratio": 6.39
+  },
+  {
+    "item": "Alder endpoints",
+    "ink": "#153d34",
+    "backing": "#fffef7",
+    "ratio": 11.88
+  },
+  {
+    "item": "Alder station letters",
+    "ink": "#ffffff",
+    "backing": "#174f43",
+    "ratio": 9.39
+  },
+  {
+    "item": "Lift note",
+    "ink": "#343e35",
+    "backing": "#fffdf5",
+    "ratio": 10.93
+  },
+  {
+    "item": "Closed lift note",
+    "ink": "#ffffff",
+    "backing": "#98331c",
+    "ratio": 7.43
+  },
+  {
+    "item": "Personal stop names",
+    "ink": "#153f35",
+    "backing": "#ffffff",
+    "ratio": 11.7
+  },
+  {
+    "item": "Personal path duration",
+    "ink": "#b23d22",
+    "backing": "#ffffff",
+    "ratio": 5.86
+  },
+  {
+    "item": "Personal path duration when feasible",
+    "ink": "#165846",
+    "backing": "#ffffff",
+    "ratio": 8.34
+  },
+  {
+    "item": "Personal place count on dots",
+    "ink": "#334f43",
+    "backing": "#bed3c1",
+    "ratio": 5.67
+  },
+  {
+    "item": "Personal place link counts",
+    "ink": "#57695b",
+    "backing": "#fffefa",
+    "ratio": 5.82
+  },
+  {
+    "item": "Personal note on dots",
+    "ink": "#395d4e",
+    "backing": "#bed3c1",
+    "ratio": 4.66
+  },
+  {
+    "item": "Conflict tag",
+    "ink": "#aa371b",
+    "backing": "#ffede1",
+    "ratio": 5.64
+  },
+  {
+    "item": "Feasible transfer",
+    "ink": "#106249",
+    "backing": "#e6f4e9",
+    "ratio": 6.45
+  },
+  {
+    "item": "Open captions",
+    "ink": "#fdfffa",
+    "backing": "#103e33",
+    "ratio": 11.86
+  },
+  {
+    "item": "Chapter heading",
+    "ink": "#dcf7a6",
+    "backing": "#103e33",
+    "ratio": 10.18
+  }
+]

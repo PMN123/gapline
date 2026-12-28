@@ -1,0 +1,147 @@
+{
+  "file": "demo/Gapline.mp4",
+  "sha256": "fc082aa9fede610d5fd0c4ea7aeea7ff1316220e1d7e66e9f96e6404d9617a10",
+  "seconds": 170,
+  "decodedFrames": 2040,
+  "codec": "h264",
+  "pixels": [
+    1440,
+    810
+  ],
+  "silent": true,
+  "cues": 26,
+  "continuous": true,
+  "peakCharactersPerSecond": 16.4,
+  "checks": [
+    {
+      "start": 0,
+      "end": 6,
+      "charactersPerSecond": 12.5
+    },
+    {
+      "start": 6,
+      "end": 12,
+      "charactersPerSecond": 15.5
+    },
+    {
+      "start": 12,
+      "end": 19,
+      "charactersPerSecond": 15
+    },
+    {
+      "start": 19,
+      "end": 25,
+      "charactersPerSecond": 15.7
+    },
+    {
+      "start": 25,
+      "end": 31,
+      "charactersPerSecond": 15
+    },
+    {
+      "start": 31,
+      "end": 37,
+      "charactersPerSecond": 14
+    },
+    {
+      "start": 37,
+      "end": 44,
+      "charactersPerSecond": 16
+    },
+    {
+      "start": 44,
+      "end": 50,
+      "charactersPerSecond": 14.8
+    },
+    {
+      "start": 50,
+      "end": 56,
+      "charactersPerSecond": 15.3
+    },
+    {
+      "start": 56,
+      "end": 62,
+      "charactersPerSecond": 15.3
+    },
+    {
+      "start": 62,
+      "end": 68,
+      "charactersPerSecond": 13.8
+    },
+    {
+      "start": 68,
+      "end": 75,
+      "charactersPerSecond": 14.3
+    },
+    {
+      "start": 75,
+      "end": 82,
+      "charactersPerSecond": 16.1
+    },
+    {
+      "start": 82,
+      "end": 88,
+      "charactersPerSecond": 12
+    },
+    {
+      "start": 88,
+      "end": 93,
+      "charactersPerSecond": 13
+    },
+    {
+      "start": 93,
+      "end": 99,
+      "charactersPerSecond": 14.3
+    },
+    {
+      "start": 99,
+      "end": 105,
+      "charactersPerSecond": 15.5
+    },
+    {
+      "start": 105,
+      "end": 111,
+      "charactersPerSecond": 15.5
+    },
+    {
+      "start": 111,
+      "end": 119,
+      "charactersPerSecond": 16.1
+    },
+    {
+      "start": 119,
+      "end": 126,
+      "charactersPerSecond": 15.3
+    },
+    {
+      "start": 126,
+      "end": 133,
+      "charactersPerSecond": 14.1
+    },
+    {
+      "start": 133,
+      "end": 140,
+      "charactersPerSecond": 14.6
+    },
+    {
+      "start": 140,
+      "end": 147,
+      "charactersPerSecond": 14
+    },
+    {
+      "start": 147,
+      "end": 155,
+      "charactersPerSecond": 14.8
+    },
+    {
+      "start": 155,
+      "end": 162,
+      "charactersPerSecond": 14.3
+    },
+    {
+      "start": 162,
+      "end": 170,
+      "charactersPerSecond": 16.4
+    }
+  ]
+}
